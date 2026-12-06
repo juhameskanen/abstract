@@ -20,19 +20,17 @@ and the Informational Action Principle}
 spacetime geometry, gravitational collapse, cosmic expansion, and the
 relational scale factor all emerge from a finite bit budget $n$ without
 hard-coded physical laws. One feature of the observed universe remains
-unexplained by that framework: the wave-like behaviour of the microcosm.
-This paper proposes and investigates the hypothesis that the quantum
-wavefunction is the universe's data-compression codec. Internal observers,
-themselves composed of compressed structures, perceive their constituent
+unexplained by that framework: the wave-like behaviour of the microcosmos.
+We propose that the quantum wavefunction is the universe's data-compression codec.
+Internal observers, themselves composed of compressed structures, perceive their constituent
 degrees of freedom as wave-like for the same reason that pixel-observers
-inside an MPEG-compressed movie would perceive their world as governed by
-a Discrete Cosine Transform: they are observing compressed information.
-We formalise and implement this as a \emph{Spectral Complexity} measure $C_s$ --- a
-continuous, computable complexity --- and show
+inside an MPEG-compressed movie would perceive their world as dithered and governed by
+a Discrete Cosine Transform. They are observing compressed information.
+We formalise and implement this as a \emph{Spectral Complexity} measure $C_s$ , a
+continuous, computable complexity, and show
 that Solomonoff-like suppression under $C_s$ selects smooth, law-like,
-wave-governed configurations over chaotic ones, resolving the Boltzmann
-brain problem without additional axioms. Numerical simulations demonstrate
-the emergence of inertia and interference from spectral compression alone.
+wave-governed configurations over chaotic ones. Numerical simulations demonstrate
+the emergence of forces, inertia and interference from spectral compression alone.
 \end{abstract}
 
 \tableofcontents
@@ -42,17 +40,12 @@ the emergence of inertia and interference from spectral compression alone.
 \section{Introduction}
 \label{sec:intro}
 
-The framework developed in Papers~I--V recovers a range of
+The framework developed in Papers~I-V recovers a range of
 physical structure from a single axiom: the universe is a finite, static,
 timeless system of $n$ bits. Gravitational collapse converges to a
 zero-entropy singularity (Paper~I). Expansion from that singularity is
 the geometric reading of entropy increase, with emergent microstructures
-following filter-independent lognormal distributions (Paper~II). The
-aspect ratio of spacetime is determined by $n$ alone, recovering
-Bekenstein--Hawking entropy to within the geometric factor $4\pi$
-(Paper~III). Matter contracts observable space relationally, reproducing
-the three-phase Friedmann expansion profile without a cosmological
-constant (Paper~IV).
+following filter-independent lognormal-like distributions (Paper~II). 
 
 One feature of the observed universe is not explained by this framework:
 the wave-like behaviour of the microcosm. Particles exhibit interference,
@@ -68,8 +61,8 @@ The quantum wavefunction is the universe's data-compression codec.}
 The argument is developed in four steps. Section~\ref{sec:analogy}
 motivates the hypothesis through the MPEG analogy.
 Section~\ref{sec:spectral} formalises spectral complexity as a
-continuous, computable measure and shows how it suppresses Boltzmann
-brains. Section~\ref{sec:simulations} presents numerical results:
+continuous, computable measure.
+Section~\ref{sec:simulations} presents numerical results:
 emergence of inertia, interference, and smooth spacetime from spectral
 compression. Section~\ref{sec:conclusion} states the results and open
 problems.
@@ -88,59 +81,64 @@ would they observe as their laws of physics?
 They would find that their constituent pixels follow mysterious,
 deterministic, wave-like patterns. To a pixel-physicist, these transitions
 would appear fundamental. In reality, they are the mathematical output of
-the Discrete Cosine Transform (DCT) --- the compression basis that MPEG
+the Discrete Cosine Transform (DCT), the compression basis that MPEG
 codecs use to represent raw pixel data in a maximally compact form.
 
 The parallel with quantum mechanics is direct. The quantum wavefunction
 distributes probability amplitudes across basis states in Hilbert space
 exactly as a spatial Fourier transform distributes image information across
-frequency coefficients. Complex-valued amplitudes are exceptionally
-efficient at encoding relational information: they produce precisely the
-spatial smoothness, structural continuity, and predictive regularity that
-stable observers require.
+frequency coefficients. 
 
 \textbf{The hypothesis is therefore:} the wave-like behaviour of the
 microcosm is not a primitive feature of reality but the signature of
 compressed information as perceived from within. An observer composed of
 compressed structures will perceive their world as wave-governed for the
-same reason that a pixel-observer would perceive DCT dynamics: the
-compression codec \emph{is} the physics.
+same reason that a pixel-observer would perceive DCT dynamics.
 
-\subsection{The Dithering Analogy and the Born Rule}
+\paragraph{Classical Dithering}
 
-The Born rule --- the identification of measurement probabilities with
-squared wavefunction amplitudes --- has a natural interpretation under
-this hypothesis.
-
-Consider a rendering engine producing a sphere with intended shading
-intensity $0.85$, on hardware restricted to discrete outputs of $0.8$ or
-$0.9$. The engine employs \emph{dithering}: distributing $0.8$ and $0.9$
-across adjacent pixels with relative frequencies $0.15$ and $0.85$
-respectively, so that the perceived average matches the target. The
-discrete output statistics are determined by the continuous target value.
-
-A quantum superposition
+A rendering engine must display a shading intensity of $0.85$ on hardware
+that can output only $0.8$ or $0.9$. It dithers: it distributes the two
+values across neighbouring pixels with equal frequencies,
 \[
-|\psi\rangle = \alpha|0.8\rangle + \beta|0.9\rangle
+  \tfrac12\cdot 0.8 + \tfrac12\cdot 0.9 = 0.85 ,
 \]
-is the universe's implementation of this same principle. The Born rule
-$P = |\alpha|^2$ is the probability rule of an optimally compressed
-continuous description rendered through a discrete measurement apparatus.
-The squaring arises because amplitudes are complex-valued: the
-information-theoretic weight of a mode is proportional to the power in
-that mode, which is the squared amplitude.
+so the perceived average matches the target. The discrete output statistics
+are fixed by the continuous description. By the selection argument of the
+previous sections, an observer inside such a rendered world should expect to
+find herself in the dithered, compressed description, since it has the
+shortest description length and the largest equivalence class.
 
-This does not constitute a derivation of the Born rule --- that would
-require a proof from the spectral complexity axioms alone. It is offered
-as a motivation: the Born rule is what optimal compression looks like when
-a continuous description meets a discrete measurement.
+\paragraph{Quantum Counterpart}
 
+A superposition
+$|\psi\rangle=\alpha|0.8\rangle+\beta|0.9\rangle$
+plays the role of the continuous description, and measurement plays the role
+of the discrete output. The expectation value is
+$\langle A\rangle=0.8\,|\alpha|^2+0.9\,|\beta|^2$, so the target $0.85$
+corresponds to $|\alpha|^2=|\beta|^2=\tfrac12$.
+
+\paragraph{Why the square: additivity of power}
+In the analogy the dithering frequencies are fixed by the target value, and
+nothing about dithering alone distinguishes $|\alpha|^2$ from $|\alpha|$.
+The square enters through an additivity requirement, as in optics. Two
+sources illuminate a surface with fields $E_1,E_2$. The fields add, but the
+additive, observable quantity is the power,
+\[
+  |E_1+E_2|^2 = |E_1|^2+|E_2|^2+2\,\mathrm{Re}(E_1^*E_2),
+\]
+and for orthogonal components the cross term vanishes, so powers add
+(Pythagoras, or Parseval in the spectral setting). A weight that adds over
+orthogonal components and is insensitive to the phase of each component
+can depend only on $|z|$, and additivity then selects $|z|^2$. The
+rendered frequencies are therefore faithful to the encoded information when
+the weight of a mode is its power.
 
 \subsection{Fermions, Bosons and Pauli Exclusion}
 
-Fermions play the role of pixels - real particles, sampled from the wavefunction through Born rule.
+Fermions play the role of pixels, real particles, sampled from the wavefunction through Born rule.
 
-Bosons don't exist as fundamental objects. They are explanatory fictions — the story we tell about
+Bosons don't exist as fundamental objects. They are explanatory fictions. They are the story we tell about
 why fermions (pixels) move the way they do, when we don't know they're being sampled from a wavefunction.
 
 The actual causal chain is:
@@ -164,9 +162,10 @@ and tried to explain their correlations without knowing about DCT, one would inv
 that looks exactly like boson exchange.
 
 This explains natively why fermions suffer from Pauli exclusion whereas bosons not.
+Bosons are a feature in QFT.
 
 
-% ============================================================
+
 \section{Spectral Complexity}
 \label{sec:spectral}
 
@@ -242,6 +241,9 @@ measure to Planck's constant.
 
 \subsection{Resolution of the Boltzmann Brain Problem}
 
+Boltzman arguments typically include ``real memories'' vs. ``false memories'' argument, 
+which does not apply in abstract universe.
+
 Under the Solomonoff prior $P(s) \propto 2^{-L(s)}$ applied to spectral
 complexity, the probability of a configuration is exponentially
 suppressed by its spectral cost. Chaotic, high-entropy configurations ---
@@ -259,7 +261,102 @@ configurations by their compressibility. We do not find ourselves in a
 chaotic universe because chaotic universes are exponentially expensive to
 describe.
 
-% ============================================================
+
+\section{Everettian Many-world Intepretation}
+\label{sec:tree}
+
+The apparent branching of Everettian quantum theory is recovered here
+without a splitting event and without a dynamical rule. The tree follows from
+what it takes for an observer to have a memory.
+
+\paragraph{Root.}
+Consider an arrangement of $n$ bits that decodes to an observer who has just
+become self-aware. Only a small subset of the $2^n$ arrangements admits such
+a reading, and the reading needs $o$ bits: a minimal body and minimal memory.
+Since the description is short, the equivalence class of such arrangements is
+large. This arrangement is the root of the hierarchy and has the largest
+measure.
+
+\paragraph{Refinement.}
+The next arrangement the observer can find herself in is one of the $2^o$
+extensions of the root. For memory to work, the successor must contain a
+description of its predecessor, since otherwise there is no continuing self.
+Each step therefore adds to the description length: new memory, a larger
+body, and further information that enters through the blurred boundary of the
+observer. That boundary is blurred because the codec cannot separate the
+modes of her wavefunction exactly into inside and outside. A longer
+description has a smaller equivalence class, so the measure decreases along
+every path. Eventually no arrangement describes her self-model at acceptable
+cost, and self-awareness fades and the body dissolves.
+
+\paragraph{Why a tree.}
+No rule dictates the tree structure. The ancestors of any given state are
+contained in its description, so they form a single chain, namely one memory
+of one history. States with a common chain share a prefix and then diverge in
+their extensions. A refinement hierarchy in which every node encodes exactly
+one parent is a tree. All arrangements exist, the traversed ones and the
+untraversed ones alike. The tree is how this looks from the standpoint of an
+observer with a given memory, and it is not the result of a process.
+
+\paragraph{Conditioning.}
+The unconditional measure over states favours the root, which taken naively
+predicts that an observer should usually find herself young (compare the
+youngness problem in eternal inflation). The relevant probabilities are
+conditional. Given her present memory content, her ancestors are fixed,
+because they are part of her description, and the probabilities apply only to
+her descendants. Earlier arrangements do contain observers, who observe
+less. They are not candidates for ``where this Alice finds herself'',
+because the present Alice is defined by her current content. This is a
+self-locating form of probability, close in spirit to
+\cite{sebens2018}.
+
+\paragraph{Smooth paths and inertia.}
+All paths exist. A jagged trajectory requires many high-frequency modes and
+therefore a long description and a small class, so the observer finds
+herself in smooth histories. In a static, timeless structure no bit flips
+inside the observer because another bit flipped outside; laws are the
+compressed correlations of the structure, not causes, and the trajectories
+the observer sees are part of her own description. \emph{Caveat:} in the
+path integral, non-smooth paths are suppressed by phase cancellation,
+not by cost. A quantitative version of this paragraph must recover the weight
+$e^{iS/\hbar}$, with stationary action near classical paths. At present the
+match is qualitative.
+
+\paragraph{Interference (conjecture).}
+If two branches differ only in information that is later discarded, their
+descriptions coincide, and they are one arrangement reached by two routes.
+Branches whose distinguishing record is retained stay separate, which is
+decoherence, and branches whose record is erased recombine, which is the
+quantum eraser. A pure tree has no recombination, so the places where it
+ceases to be a tree are the places where signed or phased amplitudes would
+have to enter. We offer this as a direction for the phase problem of
+Section~\ref{sec:open}, not as a result.
+
+\paragraph{Relation to Bell and Kochen--Specker.}
+The framework is Everettian in outcome: all continuations are parts of one
+structure, and a unique outcome is a feature of the observer's conditioning,
+not of the structure. Bell's theorem assumes a single definite result per
+measurement, and the framework drops that assumption
+\cite{bell1964,deutschhayden2000}. Kochen--Specker constrains pre-assigned
+values \cite{kochen1967}, and none are posited: values exist only within a
+decoded branch. This places the framework close to the Everett programme
+\cite{wallace2012}, with the difference that the weights come from the
+measure, in place of the branching-indifference postulate. The timeless
+character of the picture is related to \cite{pagewootters1983,barbour1999}.
+
+\paragraph{What remains open.}
+\begin{enumerate}
+  \item Show that the weight of a branch is $|a|^2$ and not its path count
+  $N$ (open problem~3 of Section~\ref{sec:open}).
+  \item Derive phases and interference, for instance from the eraser
+  conjecture above.
+  \item Recover the path-integral weighting for smooth trajectories.
+  \item Obtain Tsirelson's bound and exclude supra-quantum correlations
+  from the measure.
+  \item State the conditioning rule precisely, and show that it avoids the
+  youngness problem.
+\end{enumerate}
+
 \section{Numerical Results}
 \label{sec:simulations}
 
@@ -295,7 +392,6 @@ emerges as the compression-optimal description of overlapping structures.
 
 
 
-% ============================================================
 \section{Conclusion}
 \label{sec:conclusion}
 
@@ -306,16 +402,15 @@ hypothesis for why the microcosm waves: internal observers composed of
 compressed structures perceive their world as wave-governed because the
 compression codec of the universe is the wavefunction. 
 
-\textbf{Second}, spectral complexity --- a continuous, computable
-replacement for Kolmogorov complexity with linear frequency cost ---
+\textbf{Second}, spectral complexity, a continuous, computable
+replacement for Kolmogorov complexity with linear frequency cost,
 exponentially suppresses chaotic configurations under Solomonoff-like
 induction. Structured, law-like, compressible universes dominate the
-measure. The Boltzmann brain problem is resolved as a consequence of the
-measure, not by fine-tuning.
+measure.
 
 \textbf{Third}, numerical simulation demonstrates that inertia and
 interference emerge from spectral compression alone, without imposed
-equations of motion.
+equations of motion. 
 
 \textbf{Conjecture} (Informational Action Principle): $C_s \propto
 S_{\mathrm{Euclidean}}$, with proportionality constant determined by $n$
@@ -326,7 +421,7 @@ the bridge from the informational framework of Papers~I--VI to a full
 theory of quantum gravity, and derives $\hbar$ as the minimum spectral
 resolution of a finite informational universe.
 
-% ============================================================
+
 \section*{Open Problems}
 \label{sec:open}
 
@@ -336,21 +431,9 @@ resolution of a finite informational universe.
         the path comparison to higher-dimensional surfaces and quantifying
         the deviation.
 
-  \item \textbf{Derive the Born rule.} Show that $P = |\alpha|^2$ follows
-        from the spectral complexity axioms, using Gleason's theorem or a
-        direct information-theoretic argument.
-
-  \item \textbf{Derive $\hbar$ from $n$.} If $\hbar = \Delta\omega / \ln 2$
-        and $\Delta\omega$ is the minimum frequency resolution of a system
-        with $n$ bits, express $\hbar$ as a function of $n$ and verify
-        against the observed value using $n \approx 184$ from Paper~IV.
-
-  \item \textbf{Derive $G$ from $n$.} Paper~IV recovered Bekenstein--Hawking
-        entropy up to $4\pi$ without using $G$. A complete theory should
-        express Newton's constant as a function of $n$ alone.
 \end{enumerate}
 
-% ============================================================
+
 \section*{Simulation Code}
 
 \begin{itemize}
