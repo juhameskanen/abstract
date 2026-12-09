@@ -30,13 +30,13 @@ pdf: $(PDFS)
 html: $(HTML_DIRS)
 	@echo "HTMLs done"
 
-%.pdf: %.tex
+%.pdf: %.tex $(SRC)
 	@echo "Building $@ with profile flags..."
 	latexmk -pdf -quiet -interaction=nonstopmode \
 	    -pdflatex="pdflatex %O '$(PROF_MACRO)\input{%S}'" $<
 
 
-$(HTML_DIRS): html-%: %.tex
+$(HTML_DIRS): html-%: %.tex $(SRC)
 	@echo "Building $@..."
 	make4ht -c $*.cfg -d $@ $< "xhtml,2,sections+,next"
 	rm -f $(addprefix $*., $(TRASH_EXTS)) $*[0-9]*.* *ch[0-9]*.*
