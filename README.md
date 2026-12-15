@@ -1,38 +1,35 @@
 # The Abstract Universe
 
-## The Axioms
+## The Core Argument
 
-1. An observer capable of observing and reasoning exists.
-2. A complete Theory of Everything exists, describing all observations.
+**Zero predefined structure.**
 
-Two premises, zero predefined physical or mathematical foundations.
+No fields. No spacetime. No coupling constants. Not even information. Everything emerges.
 
-## The Fundamental Base
+**Axioms**
 
-We make no assumptions about the fundamental base. In particular, we assume no:
+- **A1.** An observer capable of observing and reasoning exists.
+- **A2.** A complete Theory of Everything exists. It describes all observations of the observer and descends to a fundamental base where nothing remains to be explained.
 
-- Finiteness or infinitude.
-- Mathematical or informational structure.
-- Distinctions, relations or properties.
-- Laws, rules or preferred configurations.
-- Space, time, fields or external agents.
+**Deduction**
 
-Even calling it *nothing*, *zero* or *infinity* is an interpretation, not a statement of intrinsic properties. 
-These are mathematical descriptions available to the observer, not properties of the base.
+- **D1.** Any predefined structure (laws, constants, symmetries, state spaces, particular configurations) leaves an unexplained fact: why this structure rather than another?
+- **D2.** A complete ToE cannot leave unexplained facts at its foundation. Therefore, its fundamental base cannot contain predefined structure. No law, mathematical structure or physical principle is exempt: even a necessary structure leaves its necessity to be explained.
+- **D3.** The base is structureless, and all distinguishable structure must emerge from it.
+- **D4.** By A1, this emergence must be capable of producing observers.
 
-The base has no words of its own, not even "information". Zero and infinity are the closest descriptions available to an observer, 
-because both are unchanged by division (zero divided yields zero, infinity divided yields infinity). 
-This invariance is what makes emergence possible. There is no substrate: dividing an abstract zero or infinity yields nothing but more of the same.
+
+## Mechanism: how structure emerges
 
 ### Emergence of unary
 
-The observer attempts to describe the fundamental base using its own mathematical language.
-
-The simplest conceivable construction is a split:
+One route by which structure can emerge is a split:
 
 $$
-U\longrightarrow (A,B) 
+U\longrightarrow (A,B)
 $$
+
+This is a construction, not a deduction from A1 and A2: it shows that such a description exists.
 
 Here, $U,A,B$ are symbols in the observer's descriptive language. They do not assert intrinsic properties of the base.
 
@@ -52,14 +49,17 @@ $$
 
 Neither expression characterizes the base. Both illustrate the same idea: a description can remain unchanged under decomposition.
 
-This produces unary objects: multiple objects with no distinguishable states.
+This produces unary objects: objects with no distinguishable states. Their multiplicity is the observer's count, not a property of the base.
 
-## Emergence of binary
+### Emergence of binary
 
 A further decomposition introduces nested relations:
 
 $$
-\begin{aligned} U&\longrightarrow(A,B),\\\ A&\longrightarrow(A_1,A_2). \end{aligned}
+\begin{aligned}
+U&\longrightarrow(A,B),\\
+A&\longrightarrow(A_1,A_2).
+\end{aligned}
 $$
 
 Now the observer can distinguish parts by their relational positions:
@@ -75,16 +75,16 @@ Repeated decomposition produces a binary tree.
 Its paths can be represented by finite binary strings:
 
 $$
-s\in\\{0,1\\}^{\*}.
+s\in\{0,1\}^{*}.
 $$
 
-The branch labels are arbitrary. Their significance arises from the observer's interpretation.
+The branch labels are arbitrary: swapping 0 and 1 gives a different string but the same relational structure. Their significance arises from the observer's interpretation.
 
-Binary information has emerged.
+A structure capable of representing binary information has emerged.
 
-## Emergence of mathematics and computation
+### Emergence of mathematics and computation
 
-Once binary distinctions are available, standard mathematical constructions provide:
+Once binary representations and their interpretation are available, standard mathematical constructions allow the emergence of arithmetic, computation and universal computation.
 
 $$
 \text{Binary strings} \longrightarrow \text{Numbers} \longrightarrow \text{Arithmetic} \longrightarrow \text{Computation} \longrightarrow \text{Turing machines}.
@@ -93,7 +93,7 @@ $$
 Mathematics and information are therefore not assumed at the foundation. They are properties of emergent observers.
 
 
-## The theory of everything
+## The Theory of Everything
 
 The original question can now be stated:
 
@@ -101,45 +101,58 @@ $$
 \boxed{ \text{Can an emergent observer describe its entire structure, including its own emergence from the fundamental base?} }
 $$
 
-The theory must explain not only the structures we observe, but also the emergence of the observer, information, mathematics and the physical laws themselves.
+This includes the emergence of the observer, observations, mathematics, information, and the physical laws themselves.
 
-This is not a metaphysical claim. A metaphysical position assumes something outside the theory, and a theory with assumptions left outside is incomplete. 
-A theory that aims at completeness cannot leave any such assumptions outside itself.
 
-## Core principle
+## Typicality
 
-The universe is static and timeless. Nothing is executed and nothing arrives from outside. 
-An **observer** is an equivalence class: all the arrangements of information that describe her.
+A1 shows that observers exist, and the construction above shows one way they can emerge. Neither says which observer-containing structures are typical. For that we need a measure, and counting provides it: take a finite set of bits and arrange it in every possible way. Each arrangement that describes the observer is a description of her, and the shortest descriptions dominate the count, however the observer is defined. This weighting is the proposal developed below and tested in the papers and simulations.
 
-> Among all arrangements, read by the spectral code, the weight of an observer is the sum over every arrangement that yields her,
+### Core principle
+
+The universe is static and timeless. Nothing is executed and nothing arrives from outside.
+Time is not a parameter of this universe. It is an ordering the observer finds among the arrangements that describe her.
+
+An **observer** is an equivalence class: all the arrangements of information that describe her. Relabeling 0 and 1, for instance, changes the arrangement but not the observer.
+
+> Among all arrangements, read by the spectral code (made precise below), the weight of an observer is the sum over every arrangement that yields her,
 > each counted as $2^{-\mathrm{length}}$.
 
-## The trinity: G – ψ – D
+### The trinity: G – ψ – D
 
 | | Layer | Role |
 |---|---|---|
-| $\psi$ | Wavefunction | Spectrally compressed description |
-| $D$ | Discrete data | Dithered samples of $\psi$ (Born rule) |
-| $G$ | Geometry | What the samples look like from inside: space, objects, the observer |
+| $\psi$ | Wavefunction | Spectral compression codec of the nature |
+| $D$ | Discrete data | Samples of $\psi$ drawn by the Born rule, dithered like pixels rendered from a smooth signal |
+| $G$ | Geometry | What the samples look like from inside, within which space, QM, GR, objects and the observer emerge |
 
-## The math
+Geometry is not a background in which $\psi$ evolves. It is what $D$ looks like from inside.
 
-A wavefunction costs its spectral description length $\mathcal{C}_{\mathrm{spec}}(\psi)$. The samples are drawn by the Born rule, here taken as independent:
+### The Math
+
+A wavefunction costs its spectral description length $\mathcal{C}_{\mathrm{spec}}(\psi)$.
+The samples are drawn by the Born rule, here taken as independent:
 
 $$
 P(D \mid \psi) = \prod_{x \in D} |\psi(x)|^2
 $$
 
-The total length of a description is therefore
+The data cost is $\mathcal{C}_D = -\log_2 P(D \mid \psi)$, so the total length of a description is
 
 $$
-\ell(\psi, D) = \mathcal{C}_{\mathrm{spec}}(\psi) - \log_2 P(D \mid \psi)
+\ell(\psi, D) = \mathcal{C}_{\mathrm{spec}}(\psi) + \mathcal{C}_D = \mathcal{C}_{\mathrm{spec}}(\psi) - \log_2 P(D \mid \psi)
 $$
 
 and the weight of an observer $O$, a set of geometries that count as her, is
 
 $$
 W(O) = \sum_{\psi} 2^{-\mathcal{C}_{\mathrm{spec}}(\psi)} \sum_{D \,:\, G(D) \in O} P(D \mid \psi)
+$$
+
+Since $2^{-\ell(\psi,D)} = 2^{-\mathcal{C}_{\mathrm{spec}}(\psi)}\,P(D \mid \psi)$, this is the core principle written out: every arrangement counted as $2^{-\mathrm{length}}$.
+
+$$
+W(O) = \sum_{(\psi, D) \,:\, G(D) \in O} 2^{-\ell(\psi, D)}
 $$
 
 The probability that she finds herself in a particular history $\gamma \in O$ is
@@ -159,6 +172,8 @@ The predictable physics emerges:
 $$
 \text{law (short } \psi\text{)} \;\Rightarrow\; \text{predictable } D \;\Rightarrow\; \text{small } \mathcal{C}_D \;\Rightarrow\; \text{large } \mathbb{P}(\gamma\mid O)
 $$
+
+Sudden jumps would need many high-frequency modes, which exponentially suppresses their measure. Inertia emerges as the smoothest, cheapest walk.
 
 
 ## Contents
@@ -180,10 +195,8 @@ Usage for academic study and non-commercial research is permitted with proper ci
 THE THEORY IS PROVIDED "AS IS". Use at your own risk of ontological crisis or wavefunction collapse.
 
 ---
-©Copyright 2001 ... 2026 - The Abstract Universe Project. All rights reserved.
+©Copyright 1988 ... 2026 - The Abstract Universe Project. All rights reserved.
 
 [![Build and Upload PDFs](https://github.com/juhameskanen/abstract/actions/workflows/build-pdf.yml/badge.svg)](https://github.com/juhameskanen/abstract/actions/workflows/build-pdf.yml) – Builds and uploads the latest PDF versions of the papers
 
 [![Build and Deploy HTML (GitHub Pages)](https://github.com/juhameskanen/abstract/actions/workflows/build-pages.yml/badge.svg)](https://github.com/juhameskanen/abstract/actions/workflows/build-pages.yml) – Generates and deploys HTML versions of papers to GitHub Pages
-
-
