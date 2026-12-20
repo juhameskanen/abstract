@@ -1,25 +1,22 @@
 # The Abstract Universe
 
-## The Core Argument
+## 1. Foundational Axioms
 
-**Zero predefined structure.**
+- **A1 (Observer):** An observer capable of observing and reasoning exists.
+- **A2 (Complete ToE):** A complete Theory of Everything exists.
+  "Complete" is taken strictly: it accounts for all observations of the observer and descends to a foundation where nothing remains unexplained.
+  Under A2, there is nothing "outside" this theory.
 
-No fields. No spacetime. No coupling constants. Not even information. Everything emerges.
+## 2. Deduction
 
-**Axioms**
+- **A1 (Observer)** establishes the starting point: an observer capable of observing and reasoning, together with everything she can observe and reason about.
+- **A2 (Complete Theory of Everything)** demands strict completeness: nothing remains unexplained, and nothing exists outside the scope of the theory.
+  Consequently, no structure at the fundamental base can be assumed to have unexplained intrinsic properties, relations, distinctions, rules or ontology.
+  Crucially, even A1's axiomatic status belongs exclusively to the *theory* (the observer's descriptive language), not to the base itself.
+- **Section 2** draws the consequences of A1 + A2: all structure, matter, spacetime, geometry, physical laws, mathematics, information, meaning and every formalism, including the axioms themselves, must be emergent and belong to the observer's descriptive language.
+  None of these categories can be attributed intrinsically to the base.
 
-- **A1.** An observer capable of observing and reasoning exists.
-- **A2.** A complete Theory of Everything exists. It describes all observations of the observer and descends to a fundamental base where nothing remains to be explained.
-
-**Deduction**
-
-- **D1.** Any predefined structure (laws, constants, symmetries, state spaces, particular configurations) leaves an unexplained fact: why this structure rather than another?
-- **D2.** A complete ToE cannot leave unexplained facts at its foundation. Therefore, its fundamental base cannot contain predefined structure. No law, mathematical structure or physical principle is exempt: even a necessary structure leaves its necessity to be explained.
-- **D3.** The base is structureless, and all distinguishable structure must emerge from it.
-- **D4.** By A1, this emergence must be capable of producing observers.
-
-
-## Mechanism: how structure emerges
+## 3. Emergence
 
 ### Emergence of unary
 
@@ -51,7 +48,7 @@ Neither expression characterizes the base. Both illustrate the same idea: a desc
 
 This produces unary objects: objects with no distinguishable states. Their multiplicity is the observer's count, not a property of the base.
 
-### Emergence of binary
+### Emergence of Binary
 
 A further decomposition introduces nested relations:
 
@@ -82,7 +79,7 @@ The branch labels are arbitrary: swapping 0 and 1 gives a different string but t
 
 A structure capable of representing binary information has emerged.
 
-### Emergence of mathematics and computation
+### Emergence of Mathematics and Computation
 
 Once binary representations and their interpretation are available, standard mathematical constructions allow the emergence of arithmetic, computation and universal computation.
 
@@ -92,21 +89,21 @@ $$
 
 Mathematics and information are therefore not assumed at the foundation. They are properties of emergent observers.
 
-
-## The Theory of Everything
-
-The original question can now be stated:
+The **A2** axiom can now be stated:
 
 $$
-\boxed{ \text{Can an emergent observer describe its entire structure, including its own emergence from the fundamental base?} }
+\boxed{ \text{An emergent observer describes its entire structure, including its own emergence down to the fundamental base where nothing remains to be explained} }
 $$
 
-This includes the emergence of the observer, observations, mathematics, information, and the physical laws themselves.
 
+## 4. Typicality and Measurements
 
-## Typicality
+**A1** shows that observers exist, and the construction above shows one way they can emerge. Neither says which observer-containing structures are typical. For that we need a measure, and counting provides it: take a finite set of bits and arrange it in every possible way. Each arrangement that describes the observer is a description of her, and the shortest descriptions dominate the count, however the observer is defined. 
 
-A1 shows that observers exist, and the construction above shows one way they can emerge. Neither says which observer-containing structures are typical. For that we need a measure, and counting provides it: take a finite set of bits and arrange it in every possible way. Each arrangement that describes the observer is a description of her, and the shortest descriptions dominate the count, however the observer is defined. This weighting is the proposal developed below and tested in the papers and simulations.
+Compression allows minimal descriptions, so observer should expect to find herself in compressed structure. 
+
+This weighting is the proposal developed below and tested in the papers and simulations.
+
 
 ### Core principle
 
@@ -115,7 +112,7 @@ Time is not a parameter of this universe. It is an ordering the observer finds a
 
 An **observer** is an equivalence class: all the arrangements of information that describe her. Relabeling 0 and 1, for instance, changes the arrangement but not the observer.
 
-> Among all arrangements, read by the spectral code (made precise below), the weight of an observer is the sum over every arrangement that yields her,
+> Among all arrangements, read by the spectral compression code (made precise below), the weight of an observer is the sum over every arrangement that yields her,
 > each counted as $2^{-\mathrm{length}}$.
 
 ### The trinity: G – ψ – D
@@ -128,8 +125,7 @@ An **observer** is an equivalence class: all the arrangements of information tha
 
 Geometry is not a background in which $\psi$ evolves. It is what $D$ looks like from inside.
 
-### The Math
-
+We observe that the universe waves according to complex-valued spectral wavefunction.  
 A wavefunction costs its spectral description length $\mathcal{C}_{\mathrm{spec}}(\psi)$.
 The samples are drawn by the Born rule, here taken as independent:
 
